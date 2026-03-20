@@ -1,0 +1,64 @@
+# -----------------------------
+# Dependencies
+# -----------------------------
+node_modules/
+**/node_modules/
+
+# -----------------------------
+# Environment / secrets
+# Keep sample files like .env.example committed
+# -----------------------------
+.env
+.env.*
+!.env.example
+!.env*.example
+
+# -----------------------------
+# Build / runtime artifacts
+# -----------------------------
+dist/
+build/
+coverage/
+tmp/
+temp/
+.cache/
+.turbo/
+.parcel-cache/
+
+# Next.js
+.next/
+out/
+
+# TypeScript
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# -----------------------------
+# IDE / OS
+# -----------------------------
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Database / ORM local files
+# -----------------------------
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Prisma generated local data
+prisma/dev.db*
+
+# -----------------------------
+# Misc
+# -----------------------------
+*.pid

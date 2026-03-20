@@ -1,0 +1,514 @@
+Project Details
+€250.00 – 750.00 EUR
+
+Bonjour,
+
+Je suis à la recherche d’un développeur expérimenté pour m’accompagner dans la création d’un projet d’intelligence artificielle innovant.
+
+L’objectif est de développer une IA conversationnelle avancée, capable d’interagir avec l’utilisateur de manière naturelle et engageante, avec une forte dimension émotionnelle (personnalité, attachement, interactions régulières, etc.).
+
+Le projet inclut notamment :
+• Un système de chat intelligent (type assistant / compagnon virtuel)
+• La création d’un personnage avec une personnalité définie
+• Des interactions dynamiques (messages automatiques, réponses contextualisées)
+• La possibilité d’intégrer du contenu multimédia (images générées, etc.)
+• Une interface moderne (mobile-first)
+• Une base évolutive vers un modèle SaaS avec abonnement
+
+Je recherche une personne capable de :
+• Me conseiller sur l’architecture technique
+• Développer une première version fonctionnelle (MVP)
+• Travailler sur le long terme si le projet évolue
+
+Je ne suis pas développeur, donc j’ai besoin d’un profil à la fois technique et capable de proposer des solutions concrètes.
+
+Merci de me faire parvenir :
+• Vos expériences similaires
+• Les technologies que vous recommandez
+• Une estimation de budget et de délai
+
+Au plaisir d’échanger,
+David
+
+Hello,
+
+I am looking for an experienced developer to help me build an innovative AI project.
+
+The goal is to create an advanced conversational AI, capable of interacting with users in a natural and engaging way, with a strong emotional component (personality, attachment, dynamic interactions, etc.).
+
+The project includes:
+• An intelligent chat system (virtual assistant / AI companion)
+• Creation of a character with a defined personality
+• Dynamic interactions (automated messages, contextual responses)
+• Integration of multimedia content (generated images, etc.)
+• A modern, mobile-first interface
+• Scalability toward a SaaS model with subscription
+
+I am looking for someone who can:
+• Advise on the technical architecture
+• Develop a functional MVP (first version)
+• Potentially collaborate long-term as the project grows
+
+I am not a developer, so I need someone who is both technically skilled and able to propose concrete solutions.
+
+Please include in your response:
+• Relevant experience or similar projects
+• Recommended technologies
+• Estimated budget and timeline
+
+Looking forward to working with you,
+David
+
+Hi Oleksii,
+
+Thank you for your message.
+
+I want to build a very simple MVP first.
+
+Main features:
+• GPT-based chat
+• Defined personality (AI companion style)
+• Basic memory (user info remembered)
+• Simple mobile-friendly interface
+
+Important:
+I do NOT want a complex architecture or advanced AI for now.
+
+The goal is to quickly test the idea with a working product.
+
+Can you please confirm:
+1. Exactly what you will deliver for 500€
+2. Which technologies you will use (OpenAI, backend, etc.)
+3. If the code will be clean and reusable for future development
+
+Thank you!
+2:08 PM
+
+Hello Thanks for reaching out me.
+1: Yes, that is same with my proposal.
+2: Regarding the stacks, I will use Next.js for the frontend and FastAP or Node.js I for the backend. Also for the database, I will use PostgreSQL.
+For the AI models, I recommend OpenAI.
+3. Sure, scalable and maintainable is my best skill for the future. DOn'tworry about that
+2:17 PM
+
+Based on that I can provide a GPT based chatbot with a defined personality and basic memory (user info retention).
+2:18 PM
+
+D
+Thanks, that sounds good.
+
+Before we proceed, I just want to confirm clearly:
+• Will I receive a working web app (mobile-friendly)?
+• Will it be hosted or do I need to host it myself?
+• Will I get full source code?
+• Can I easily modify it later or give it to another developer?
+
+Also:
+• Can you include a simple UI (chat style, like messaging app)?
+
+Once I have this confirmation, we can move forward.
+2:22 PM
+
+Sure, I will provide mobile friendly frotnend and also will delivery full source codebase.
+Regarding the hosting, I can use my development VPS for the hosting and you can check update real time.
+Also I will implement well comment on codebase so that you can easily update later. there is no problem on my side
+2:24 PM
+
+I can also make simple mobile friendly chatting interface as well
+2:25 PM
+
+D
+One important thing:
+
+The personality is VERY important for me.
+
+I don’t want just a basic chatbot.
+
+I want:
+• a strong personality (like a real person)
+• emotional responses (happy, jealous, caring, etc.)
+• engaging conversations (not robotic)
+• feeling of connection with the user
+
+It doesn’t need to be perfect, but it should feel human and engaging.
+
+Can you handle this in the MVP?
+2:29 PM
+
+Other thing:
+
+After delivery, I want to be able to host it on my own (VPS or hosting).
+So I need everything needed to run the project independently.
+
+If that’s confirmed, we can proceed.
+2:30 PM
+
+Don't worry about that. As you can see on my profile. I am preffered and verifed Freelancer. And you can see my main skill is AI on my title
+2:30 PM
+
+David .
+
+@davidl166
+
+Other thing:… more
+Sure no problem. I can provide guide document or can hanle hosting to your VPS directly
+2:31 PM
+
+D
+I understand your experience.
+
+But this part is very important for me.
+
+Can you explain briefly HOW you will create:
+• emotional responses
+• strong personality
+• engaging conversations (not robotic)
+
+Will you use prompt engineering or specific logic for this?
+
+I just want to be sure the chatbot feels human, not basic.
+2:32 PM
+
+Sure. I will explain. I already have experience with cartoon charaters chatbot system and it will be very helpful for this project.
+For the Emotinal Responses : I'll use a combination of GPT based models with carefully crafted prompts that focus on empathy, context awareness, and emotional tone. The chatbot will be trained to recognize emotional cues in the conversation and respond with appropriate emotional intelligence.
+2:35 PM
+
+For the Stong Personality, I'll define the character's voice and personality traits through prompt engineering, ensuring the chatbot consistently maintains a defined style and attitude throughout interactions. This will make the conversations feel personal and consistent.
+2:36 PM
+
+FOr the Engaging Conversations,
+Instead of just simple responses, I'll implement a more dynamic, conversation-driven approach. This will involve using a mix of contextual and dynamic responses, where the chatbot remembers user details and adapts to their preferences. The aim is for the chatbot to feel more like an engaging companion rather than a basic assistant.
+2:37 PM
+
+D
+Thank you for your detailed answers. I’m happy to move forward and work with you on this project.
+
+I want to keep the MVP simple and fast, as discussed:
+• GPT-based chat
+• Strong personality
+• Basic memory
+• Mobile-friendly interface
+
+However, there are a few important elements that I want to include from the beginning:
+• The AI should feel like a real companion, not just a basic chatbot
+• It must have clear emotions (caring, playful, jealous, etc.)
+• Conversations should feel natural and engaging
+• The UI should be clean, modern, and visually appealing (chat-style like a messaging app)
+
+Also, one important point:
+I want the AI to be able to speak, not only send text messages.
+
+If full voice integration is too complex for the MVP, then the structure should at least be ready to support it in the next phase.
+
+Additionally, I want the AI to be able to:
+• send messages naturally
+• create a feeling of connection with the user
+
+We will also define the personality in more detail together during the process.
+
+If everything is clear, we can start.
+2:52 PM
+
+Yes, regarding the voice chatting. It is hard with current budget. let me build chatbot can support voice chatting later. Codebase will be clean and also can implement voice chatting function easily. I can ensure about that.
+Otherwise, no problem with your requirements.
+2:57 PM
+
+D
+Perfect, that works for me.
+
+Let’s start with the MVP as discussed.
+We will add voice in the next phase.
+
+I will now prepare a detailed document describing exactly what I want for the AI (personality, behavior, style of conversation, etc.), so we can implement it properly.
+
+I will send it to you shortly.
+3:01 PM
+
+Ok. I will wait your document.
+3:02 PM
+
+D
+I’ve prepared a document with all the requirements.
+Please review it and let me know if everything is clear before we start.
+
+Also, if you have any ideas, improvements, or suggestions based on your experience, feel free to share them. I’m open to optimizing the project.
+3:16 PM
+
+AI_Companion_Project_Document.pdf
+3:16 PM
+
+David .
+
+@davidl166
+
+I’ve prepared a document with… more
+Ok let me check it and willl reach out you in short time
+3:20 PM
+
+D
+Yes take you time. Thank you
+3:20 PM
+
+Ok. I cheked done. and I am confident with this project.
+Can we start work right now? I will provide you first update at this time tomorrow.
+3:22 PM
+
+Could you award me so that I can start work?
+If you award me, fund will be deposited to the Escrow system and after you checked done my work, you can release it.
+3:24 PM
+
+D
+Perfect, I’m ready to start.
+
+Just to confirm quickly before we begin:
+
+– I will receive full source code
+– I can host it myself
+– You will provide simple setup instructions
+
+Also, I will send you a detailed document with all features.
+
+If all good, we can start 👍
+3:30 PM
+
+Sure, I agree with that
+3:31 PM
+
+Could you award me so that I can staet work rifht now?
+4:11 PM
+
+*right
+4:11 PM
+
+D
+My wife who works with me 😊 ask me te send you this:
+
+
+Project Update – Final Specifications & Pricing Request
+
+Hello,
+
+Thank you again for your time and your previous answers. Before moving forward, I would like to clarify and refine the project based on a more precise concept.
+
+---
+
+## 🎯 1. Project Vision (Updated)
+
+The goal is to create an AI companion (girlfriend/boyfriend) with a strong emotional interaction, but now focused on a specific niche:
+
+👉 Primary concept:
+An AI companion that helps users learn a language (mainly French) while building a real emotional connection.
+
+This is not just a chatbot — it should feel like a real relationship experience.
+
+---
+
+## 💡 2. Core Features Required
+
+### 🧠 AI Personality
+- The AI must have a defined personality
+- Ability to show emotions (affection, jealousy, humor, etc.)
+- Ability to initiate conversations (not only respond)
+
+---
+
+### 💬 Communication
+- Text messaging (main feature)
+- Voice messages (optional but highly recommended)
+- Natural, human-like conversations
+
+---
+
+### 🌍 Multilingual
+- Must support multiple languages:
+- French (priority)
+- English
+- Spanish (optional but preferred)
+
+---
+
+### 🎓 Language Learning Integration
+- The AI should:
+- Adapt to the user’s level
+- Help improve language through conversation
+- Correct gently and naturally
+- Encourage daily interaction
+
+---
+
+### 👤 Customization
+User must be able to choose:
+- Gender (male/female)
+- Appearance (skin tone, hair, etc.)
+- Personality style (soft, funny, dominant, etc.)
+
+---
+
+### 📲 Engagement System
+- The AI should be able to:
+- Send messages proactively (daily messages, “I miss you”, etc.)
+- Create a feeling of connection and habit
+
+---
+
+### 🖼️ Media (Optional / Advanced)
+- Ability to send images (AI-generated character)
+- Daily life simulation (activities, moments, etc.)
+
+---
+
+## 🛠️ 3. Technical Expectations
+
+I would like your recommendation on:
+- Best AI model (OpenAI, custom, etc.)
+- Backend structure
+- Mobile-first approach (very important)
+- Scalability for future SaaS
+
+---
+
+## 🚀 4. Project Phases
+
+I prefer to build this in steps:
+
+### Phase 1 (MVP)
+- Functional AI chat
+- Basic personality
+- Language interaction
+
+### Phase 2
+- Voice
+- Personalization
+- Proactive messages
+
+### Phase 3
+- Images
+- Advanced emotional system
+- Subscription system
+
+---
+
+## 💰 5. Pricing Request
+
+Based on this updated and more precise scope, I would like you to:
+
+👉 Provide:
+- Your estimated total price for Phase 1 (MVP)
+- Estimated cost for full project (Phases 1–3)
+- Timeline for each phase
+
+---
+
+## 💡 6. Open to Suggestions
+
+If you have ideas to improve the concept, features, or technical approach, I am very open to your recommendations.
+
+---
+
+Thank you, and I look forward to your detailed feedback and pricing.
+
+Best regards
+4:26 PM
+
+And then we can start.
+My native language is French. But I also speak English and Spanish if you prefer
+4:27 PM
+
+Ok. for the MVP step, My estimation price is 500 EUR in 7 days and also for the whole project. my estimation budget is 3k. EUR
+This is just only estimated based on your requirements.
+If you need any more feature, such as admin panel. user management. etc , I need more budget.
+Thank you
+4:34 PM
+
+D
+Nice
+4:43 PM
+
+The idea is to design an AI girlfriend or boyfriend that can provide comfort to everyone — from young individuals to elderly people experiencing loneliness.
+Then, the concept is to combine this character with language learning.
+4:43 PM
+
+I will award you as soon as I come back to my house.
+4:43 PM
+
+Thank you
+4:43 PM
+
+Ok. Thank you
+4:45 PM
+
+Mar 18, 2026
+
+D
+Hi. I have sent the payment. We just need to wait for it to arrive
+2:18 PM
+
+
+Milestone created by @davidl166
+Initial deposit
+ — €200.00 EUR
+2:19 PM
+
+Congratulations, your bid has been awarded!
+Click the Accept button below to start working.
+
+This project has a budget of €500.00 EUR and you will be charged a project commission of €50.00 EUR once you've accepted.
+
+Accept
+2:19 PM
+
+D
+It’s done😊
+2:19 PM
+
+Please take a look at the Candy.ai app to get a clear idea of the design, voice interaction, and overall experience I would like to achieve
+2:24 PM
+
+Ok. Thanks for yor award. let me start my work. and will udate you at this time tomorrow. Let me check that webiste as well. Have a geat day
+2:25 PM
+
+D
+Thanks. Have a good job
+2:26 PM
+
+👍
+2:38 PM
+
+Oh, onething I forgot. Could you provide me OpenAI API key?
+2:50 PM
+
+D
+I will create the OpenAI API key and integrate it myself later for security reasons.
+For now, please continue development using a placeholder or your own test key. If it’s ok for you?
+2:55 PM
+
+OpenAI doesn't support any place holder or test key anymore from a few moneths ago
+3:06 PM
+
+most cheap version API KEY is possible for development.
+3:06 PM
+
+D
+I understand. However, for security reasons, I prefer not to share my personal API key.
+You can use your own key for development and testing, and I will integrate mine at the final stage.
+Let me know if that works for you.
+3:17 PM
+
+Okay, I will buy API KEY.
+If you are sensitive about your API KEY, you can regenerate it after development.
+3:39 PM
+
+D
+I understand your point, but for security reasons I will not share my API key at any stage of development.
+
+It’s standard practice that each developer uses their own API key for testing. I will integrate my own key only once the project is completed and ready to go live.
+
+Thank you for your understanding. If you have any suggestions or improvements for the project, feel free to share them.
+4:23 PM
+
+Ok no problem.
+4:24 PM
+
+D
+Thanks for your understanding
+

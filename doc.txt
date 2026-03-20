@@ -1,0 +1,27 @@
+AI Companion Project – MVP Requirements
+1. Core Concept
+The AI should act as a virtual girlfriend/boyfriend, not just a chatbot. It must feel human, emotional,
+and engaging.
+2. Personality & Emotions
+The AI must show emotions (caring, playful, jealous, etc.), adapt tone based on conversation, and
+maintain a consistent personality.
+3. Conversation Style
+Natural and human-like communication. Short messages like real chat, sometimes multiple
+messages in a row, engaging and not robotic.
+4. Proactive Behavior
+The AI should send messages on its own, restart conversations, and react if the user is inactive.
+5. Memory
+The AI should remember user information, reuse it in future conversations, and adapt responses
+based on past interactions.
+6. Relationship Evolution
+The AI should build a connection over time, become more attached to the user, and feel more
+personal with usage.
+7. Customization
+Users should be able to choose male or female AI, appearance (skin, hair, etc.), and personality
+style.
+8. Interface
+Simple chat interface, mobile-friendly, modern and clean design.
+9. Voice (Future-ready)
+MVP will be text-based, but the structure must allow future voice integration.
+10. Multi-language
+Support at least English and French, with ability to switch or adapt language.
